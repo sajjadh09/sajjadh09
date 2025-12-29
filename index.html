@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Sajjad | Software Engineer & Tech Writer</title>
+   <link rel="stylesheet" href="style.css">
+   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+   <script type="text/javascript">
+     (function(){
+        emailjs.init("tQg-ORHKROt-NGZdR"); // Replace with your public key
+     })();
+   </script>
+</head>
+<body data-theme="light">
+   <!-- Scroll Progress -->
+   <div class="scroll-progress"></div>
+   <!-- Navigation -->
+   <nav class="navbar">
+       <div class="nav-container">
+           <div class="nav-logo">
+               <i class="fas fa-code"></i> Sajjad Blog
+           </div>
+           <ul class="nav-menu">
+               <li><a href="#home" class="nav-link">Home</a></li>
+               <li><a href="#about" class="nav-link">About</a></li>
+               <li><a href="#projects" class="nav-link">Projects</a></li>
+               <li><a href="#blog" class="nav-link">Articles</a></li>
+               <li><a href="#services" class="nav-link">Services</a></li>
+               <li><a href="#contact" class="nav-link">Contact</a></li>
+           </ul>
+           <div class="nav-icons">
+               <a href="#" class="search-toggle"><i class="fas fa-search"></i></a>
+               <button class="theme-toggle"><i class="fas fa-moon"></i></button>
+               <button class="mobile-menu"><i class="fas fa-bars"></i></button>
+           </div>
+       </div>
+       <!-- Search Bar -->
+       <div class="search-bar">
+           <input type="text" id="search-input" placeholder="Search articles & projects...">
+           <button class="search-close"><i class="fas fa-times"></i></button>
+       </div>
+   </nav>
+   <!-- Hero Section -->
+   <section id="home" class="hero">
+       <div class="hero-content">
+           <div class="hero-text">
+               <h1 class="hero-title">Software Engineer & <span class="gradient-text">Tech Writer</span></h1>
+               <p class="hero-subtitle">Building innovative solutions | Writing about Python, AI, Web Dev, Islamic Knowledge| Software Engineering Freelancer from Abuja, Nigeria</p>
+               <div class="hero-buttons">
+                   <a href="#projects" class="btn btn-primary">View Projects</a>
+                   <a href="#contact" class="btn btn-secondary">Hire Me</a>
+               </div>
+           </div>
+           <div class="hero-stats">
+               <div class="stat">
+                   <span class="stat-number" data-target="10">10</span>
+                   <span>Projects</span>
+               </div>
+               <div class="stat">
+                   <span class="stat-number" data-target="6">6</span>
+                   <span>Articles</span>
+               </div>
+               <div class="stat">
+                   <span class="stat-number" data-target="100">67</span>
+                   <span>Happy Clients</span>
+               </div>
+           </div>
+       </div>
+   </section>
+   <!-- About Section -->
+   <section id="about" class="section">
+       <div class="container">
+           <h2 class="section-title">About Me</h2>
+           <div class="about-grid">
+               <div class="about-text">
+                   <h3>Software Engineer & Freelancer</h3>
+                   <p>Software developer from Nigeria. Building Python AI tools and responsive websites, passionate about AI, Machine Learning, Clean Code, Modern Web Tech, and helping local businesses go digital.. Running a freelance tech business also writing books and articles about my industry and Islamic themes.</p>
+                   <div class="skills">
+                       <h4>Skills</h4>
+                       <div class="skill-tags">
+                           <span>HTML/CSS/JS</span>
+                           <span>Python</span>
+                           <span>React</span>
+                           <span>Node.js</span>
+                           <span>AI/ML</span>
+                           <span>WordPress</span>
+                       </div>
+                   </div>
+               </div>
+               <div class="about-image">
+                   <div class="image-placeholder">
+                       <i class="fas fa-user"></i>
+                   </div>
+               </div>
+           </div>
+       </div>
+   </section>
+   <!-- Projects Section -->
+   <section id="projects" class="section">
+       <div class="container">
+           <h2 class="section-title">Featured Projects</h2>
+           <div class="projects-grid" id="projects-grid">
+               <!-- Projects populated by JS -->
+           </div>
+       </div>
+   </section>
+   <!-- Blog Section -->
+   <section id="blog" class="section">
+       <div class="container">
+           <h2 class="section-title">My Articles</h2>
+           <div class="blog-grid" id="blog-grid">
+               <!-- Blog posts populated by JS -->
+           </div>
+       </div>
+   </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title">Services for Business</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>Web Development</h3>
+                    <p>Modern, responsive websites that convert visitors to customers</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-robot"></i>
+                    <h3>AI Automation</h3>
+                    <p>Python bots and automation for business efficiency</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-ticket-alt"></i>
+                    <h3>Event Ticketing</h3>
+                    <p>Custom ticketing platforms for events, concerts, and businesses</p>
+                </div>
+            </div>
+        </div>
+    </section>
+   <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Let's Work Together</h2>
+            <form class="contact-form" id="contact-form">
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" name="subject" placeholder="Project/Business Inquiry" required>
+                </div>
+                <div class="form-group">
+                    <textarea name="message" placeholder="Tell me about your project..." rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+   <footer class="footer">
+       <div class="container">
+           <p>&copy; 2025 Sajjad. Built with ❤ and clean code</p>
+       </div>
+   </footer>
+   <script src="script.js"></script>
+</body>
+</html>
